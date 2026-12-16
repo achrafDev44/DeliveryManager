@@ -131,3 +131,7 @@ SELECT * FROM deliveries;
 SELECT * FROM deliveries
 WHERE status = 'pending';
 
+-- Afficher uniquement les livraisons effectuées
+SELECT * FROM deliveries
+WHERE status = 'delivered';
+
