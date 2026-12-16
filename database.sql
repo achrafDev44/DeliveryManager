@@ -147,6 +147,9 @@ WHERE delivery_date BETWEEN '2026-10-01' AND '2026-12-31';
 SELECT * FROM deliveries
 WHERE courier_id = 2;
 
+-- Rechercher les livraisons dont la description contient un mot précis
+SELECT * FROM deliveries
+WHERE description LIKE '%commande%';
 
 
 
