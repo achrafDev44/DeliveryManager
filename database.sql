@@ -165,4 +165,7 @@ SELECT * FROM deliveries
 ORDER BY id DESC
 LIMIT 10;
 
+-- Calculs et statistiques sur les livraisons
 
+-- Calculer le montant total des livraisons.
+SELECT SUM(amount)FROM deliveries;
