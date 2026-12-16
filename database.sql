@@ -23,6 +23,18 @@ CREATE TABLE deliveries(
     FOREIGN KEY (courier_id) REFERENCES couriers(id)
 );
 
+-- Insertion et manipulation des données
+
+INSERT INTO couriers (name ,phone, vehicle_type, description)
+    VALUES
+    ('amine' ,'0612358535' ,'car' ,'Livreur ponctuel'),
+    ('achraf' ,'0667895032' ,'motorcycle' ,'Livreur sérieux et endurant'),
+    ('diyaa' ,'0617642910' ,'motorcycle' ,'Livreur ponctuel et dynamique,'),
+    ('hamza' ,'06614578189' ,'car' ,'Livreur autonome et rigoureux'),
+    ('adam' ,'0715642317' ,'car' ,'Coursier fiable et organisé'),
+    ('mohammed' ,'0618678514' ,'motorcycle' ,'Chauffeur-livreur réactif');
+
+
 
 
 
