@@ -127,4 +127,7 @@ WHERE id = 10;
 -- afficher toutes les livraisons enregistrées
 SELECT * FROM deliveries;
 
+-- Afficher uniquement les livraisons en attente
+SELECT * FROM deliveries
+WHERE status = 'pending';
 
