@@ -83,6 +83,45 @@ UPDATE deliveries
 SET delivery_date =  '2026-06-15'
 WHERE id = 30;
 
+--  Répartir les livraisons sur plusieurs mois
+
+UPDATE deliveries
+SET delivery_date = '2026-05-18' 
+WHERE id = 29;
+
+UPDATE deliveries
+SET delivery_date = '2026-11-18' 
+WHERE id = 2;
+
+UPDATE deliveries
+SET delivery_date = '2026-10-20'
+WHERE id = 3;
+
+UPDATE deliveries
+SET delivery_date = '2026-9-28'
+WHERE id = 4;
+
+UPDATE deliveries
+SET delivery_date = '2026-8-03'
+WHERE id = 5;
+
+-- Modifier une livraison existante
+ UPDATE deliveries
+ SET description ='Materiel sportif'
+ WHERE id = 5;
+
+UPDATE deliveries
+SET description ='fruits et legumes'
+WHERE id = 3;
+
+UPDATE deliveries
+SET description ='Materiel de pc'
+WHERE id = 6;
+
+-- Supprimer une livraison 
+DELETE FROM deliveries
+WHERE id = 10;
+
 
 
 
