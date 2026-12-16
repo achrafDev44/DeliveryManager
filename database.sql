@@ -135,3 +135,7 @@ WHERE status = 'pending';
 SELECT * FROM deliveries
 WHERE status = 'delivered';
 
+-- Rechercher les livraisons dont le montant dépasse 33 DH.
+SELECT * FROM deliveries
+WHERE amount >500.00;
+
