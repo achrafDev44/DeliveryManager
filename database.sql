@@ -160,6 +160,9 @@ SELECT * FROM deliveries
 ORDER BY amount DESC
 LIMIT 5;
 
-
+-- Afficher les 10 dernières livraisons enregistrées.
+SELECT * FROM deliveries
+ORDER BY id DESC
+LIMIT 10;
 
 
