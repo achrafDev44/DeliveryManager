@@ -140,7 +140,14 @@ SELECT * FROM deliveries
 WHERE amount >500.00;
 
 --  Afficher les livraisons effectuées entre deux dates
-
 SELECT * FROM deliveries
 WHERE delivery_date BETWEEN '2026-10-01' AND '2026-12-31';
+
+-- Rechercher les livraisons associées à un livreur précis
+SELECT * FROM deliveries
+WHERE courier_id = 2;
+
+
+
+
 
