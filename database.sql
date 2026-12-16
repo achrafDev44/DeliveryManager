@@ -169,3 +169,7 @@ LIMIT 10;
 
 -- Calculer le montant total des livraisons.
 SELECT SUM(amount)FROM deliveries;
+
+-- Calculer le montant total des livraisons effectuées.
+SELECT  SUM(amount) FROM deliveries
+WHERE status = 'delivered';
