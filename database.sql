@@ -151,6 +151,9 @@ WHERE courier_id = 2;
 SELECT * FROM deliveries
 WHERE description LIKE '%commande%';
 
+--  Afficher les livraisons triées par  prix
+SELECT * FROM deliveries
+ORDER BY amount  DESC;
 
 
 
