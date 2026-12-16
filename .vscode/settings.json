@@ -12,7 +12,8 @@
             "driver": "MySQL",
             "username": "delivery_user",
             "name": "Local my sql",
-            "database": "delivery_service"
+            "database": "delivery_service",
+            "askForPassword": true
         }
     ]
 }
