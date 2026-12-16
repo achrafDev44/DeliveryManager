@@ -139,3 +139,8 @@ WHERE status = 'delivered';
 SELECT * FROM deliveries
 WHERE amount >500.00;
 
+--  Afficher les livraisons effectuées entre deux dates
+
+SELECT * FROM deliveries
+WHERE delivery_date BETWEEN '2026-10-01' AND '2026-12-31';
+
