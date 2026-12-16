@@ -72,4 +72,17 @@ INSERT INTO deliveries (order_reference, description, amount, status, delivery_d
     ('ORD-2026-030' ,'Commande de stylo' , 20.00, 'delivered', '2026-11-23' ,4);
 -- SELECT * FROM deliveries; pour voir  insertion de 30 livraisons
 
+-- Modifier les montants, les statuts et des livraisons
+UPDATE deliveries 
+SET amount = 70,
+    status = 'pending'
+WHERE id = 30;
+
+-- modifier la date de la livraisons
+UPDATE deliveries
+SET delivery_date =  '2026-06-15'
+WHERE id = 30;
+
+
+
 
