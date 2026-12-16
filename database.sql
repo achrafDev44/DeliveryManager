@@ -122,6 +122,9 @@ WHERE id = 6;
 DELETE FROM deliveries
 WHERE id = 10;
 
+-- Recherche et filtrage des livraisons
 
+-- afficher toutes les livraisons enregistrées
+SELECT * FROM deliveries;
 
 
