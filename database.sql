@@ -177,3 +177,6 @@ WHERE status = 'delivered';
 -- Calculer le montant total des livraisons en attente
 SELECT  SUM(amount) FROM deliveries
 WHERE status = 'pending';
+
+-- Calculer le nombre total de livraisons.
+SELECT COUNT(*) FROM deliveries;
