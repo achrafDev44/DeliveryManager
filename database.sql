@@ -190,7 +190,12 @@ SELECT MAX(amount) FROM deliveries;
 -- Identifier la livraison ayant le montant le moins élevé.
 SELECT MIN(amount) FROM deliveries;
 
---  calculer le montant total des livraisons effectuées pendant un mois précis.
+--  Calculer le montant total des livraisons effectuées pendant un mois précis.
 SELECT SUM(amount) FROM deliveries
+WHERE status = 'delivered'
+AND MONTH(delivery_date) = 12;
+
+--  Calculer le nombre total de livraisons effectuées pendant un mois précis.
+SELECT COUNT(amount) FROM deliveries
 WHERE status = 'delivered'
 AND MONTH(delivery_date) = 12;
