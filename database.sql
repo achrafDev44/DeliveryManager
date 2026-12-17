@@ -186,3 +186,6 @@ SELECT AVG(amount) FROM deliveries;
 
 -- Identifier la livraison ayant le montant le plus élevé.
 SELECT MAX(amount) FROM deliveries;
+
+-- Identifier la livraison ayant le montant le moins élevé.
+SELECT MIN(amount) FROM deliveries;
