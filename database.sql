@@ -206,3 +206,9 @@ AND MONTH(delivery_date) = 12;
 SELECT deliveries.order_reference, couriers.name
 FROM deliveries 
 INNER JOIN couriers ON deliveries.courier_id = couriers.id;
+
+-- Avec WHERE 
+SELECT deliveries.order_reference, couriers.name
+FROM deliveries
+INNER JOIN couriers
+WHERE couriers.id = deliveries.courier_id;
