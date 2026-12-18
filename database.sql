@@ -199,3 +199,10 @@ AND MONTH(delivery_date) = 12;
 SELECT COUNT(amount) FROM deliveries
 WHERE status = 'delivered'
 AND MONTH(delivery_date) = 12;
+
+-- BONUS 
+
+--  Afficher chaque livraison avec le nom du livreur responsable 
+SELECT deliveries.order_reference, couriers.name
+FROM deliveries 
+INNER JOIN couriers ON deliveries.courier_id = couriers.id;
